@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1146" height="600" viewBox="0 0 1146 600" role="img" aria-label="cloudbuckethunt — web lab">
+<rect width="1146" height="600" rx="10" fill="#0d1117"/>
+<rect width="1146" height="30" rx="10" fill="#161b22"/><rect y="20" width="1146" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="573" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">cloudbuckethunt — web lab</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">cloudbuckethunt lab labcorp --check-write</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">PROVIDER  BUCKET                 STATE                      OBJECTS  SENSITIVE  URL</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">--------  ---------------------  -------------------------  -------  ---------  ------------------------------------------------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">s3        lab-backups            </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#ff5c5c" font-weight="bold">PUBLIC WRITE</tspan><tspan fill="#c9d1d9">  4        3          https://lab-backups.s3.amazonaws.com/</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">gcs       lab-backups            </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#ff5c5c" font-weight="bold">PUBLIC WRITE</tspan><tspan fill="#c9d1d9">  4        3          https://storage.googleapis.com/lab-backups/</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">s3        lab-private            exists (private)                               https://lab-private.s3.amazonaws.com/</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">gcs       lab-private            exists (private)                               https://storage.googleapis.com/lab-private/</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">s3        lab-logs               exists (private)                               https://lab-logs.s3.amazonaws.com/</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">gcs       lab-logs               exists (private)                               https://storage.googleapis.com/lab-logs/</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">azure     labcorp                account exists                                 https://labcorp.blob.core.windows.net/</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">azure     labcorp/public         </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">                2        0          https://labcorp.blob.core.windows.net/public?restype=contai…</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">azure     labcorpbackup          account exists                                 https://labcorpbackup.blob.core.windows.net/</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">azure     labcorpbackup/backups  </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">                3        2          https://labcorpbackup.blob.core.windows.net/backups?restype…</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">s3        labcorp-dev            exists (private)                               https://labcorp-dev.s3.amazonaws.com/</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">gcs       labcorp-dev            exists (private)                               https://storage.googleapis.com/labcorp-dev/</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">s3        labcorp-static         </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">                3        1          https://labcorp-static.s3.amazonaws.com/</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">gcs       labcorp-static         </tspan><tspan fill="#ff9f43" font-weight="bold">PUBLIC LIST</tspan><tspan fill="#c9d1d9">                3        1          https://storage.googleapis.com/labcorp-static/</tspan></text>
+<text x="20" y="395"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                                   FINDING</tspan></text>
+<text x="20" y="413"><tspan fill="#484f58">--------  ---------------------------------------  --------------------------------------------------------------------------</tspan></text>
+<text x="20" y="431"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  lab-backups.s3.amazonaws.com:443         Anyone can write to S3 bucket lab-backups</tspan></text>
+<text x="20" y="449"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  storage.googleapis.com:443               Anyone can write to GCS bucket lab-backups</tspan></text>
+<text x="20" y="467"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      lab-backups.s3.amazonaws.com:443         S3 bucket lab-backups lists publicly (4 objects, 3 sensitive)</tspan></text>
+<text x="20" y="485"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      labcorp-static.s3.amazonaws.com:443      S3 bucket labcorp-static lists publicly (3 objects, 1 sensitive)</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      labcorpbackup.blob.core.windows.net:443  AZURE bucket labcorpbackup/backups lists publicly (3 objects, 2 sensitive)</tspan></text>
+<text x="20" y="521"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      storage.googleapis.com:443               GCS bucket lab-backups lists publicly (4 objects, 3 sensitive)</tspan></text>
+<text x="20" y="539"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      storage.googleapis.com:443               GCS bucket labcorp-static lists publicly (3 objects, 1 sensitive)</tspan></text>
+<text x="20" y="557"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    labcorp.blob.core.windows.net:443        AZURE bucket labcorp/public lists publicly (2 objects)</tspan></text>
+<text x="20" y="575"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      cloud storage                            14 bucket(s) / account(s) found, 6 public</tspan></text>
+</g>
+</svg>

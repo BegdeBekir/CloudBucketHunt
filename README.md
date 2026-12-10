@@ -4,6 +4,10 @@
 
 **Generates the bucket names an organisation is likely to use, finds the ones that exist on S3, GCS and Azure, and shows which of them anyone can list — and whether backups, dumps and keys are in them.**
 
+![CloudBucketHunt — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Public buckets remain one of the most common cloud leaks. CloudBucketHunt combines company keywords and domains with
 60+ suffixes (`backup`, `dev`, `prod`, `static`, `logs`, `uploads`, `terraform`…) and separators, and takes bucket
 names straight from CNAMEs SubdomainHunt found (`--from`). For every candidate it asks anonymously:
