@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudbuckethunt"
+version = "1.0.0"
+description = "Generates the bucket names an organisation is likely to use, finds the ones that exist on S3, GCS and Azure, and shows which of them anyone can list — and whether backups, dumps and keys are in them."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "recon", "cloud-security", "s3", "azure-storage", "gcs"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/CloudBucketHunt"
+Issues = "https://github.com/BegdeBekir/CloudBucketHunt/issues"
+
+[project.scripts]
+cloudbuckethunt = "cloudbuckethunt.cli:main"
+
+[tool.setuptools]
+packages = ["cloudbuckethunt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
